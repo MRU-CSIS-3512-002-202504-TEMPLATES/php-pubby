@@ -1,0 +1,1 @@
+<li><a data-ticker="<?= $stock['ticker'] ?>" href="<?= stocklink($stock) ?>"><?= $stock['name'] ?></a></li>
